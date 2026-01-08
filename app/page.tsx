@@ -1,14 +1,26 @@
-import Index from "@/components/mainpages/Index";
+import Index from "@/components/mainpages/Index"; 
+import Trusted from "@/components/mainpages/Trusted";
+import UploadingPage from "@/components/mainpages/Upload";
 export default function Home() {
   return (
     <main>
-      <section>
-        <div className="absolute inset-0 bg-[url('/assets/bg/Rectangle18.png')] bg-cover bg-center" />
-<div className="absolute inset-0 bg-[url('/assets/bg/Group7.png')] opacity-90" />
+      {/* INDEX SECTION */}
+      <section className="relative overflow-hidden">
+        {/* Backgrounds */}
+        <div className="absolute inset-0 bg-[url('/assets/bg/Rectangle18.png')] bg-cover bg-center -z-10" />
+        <div className="absolute inset-0 bg-[url('/assets/bg/Group7.png')] opacity-90 -z-10" />
 
-         <div className="relative z-10">
-          <Index />
-        </div>
+        {/* Content */}
+        <Index />
+      </section>
+
+      {/* TRUSTED SECTION */}
+      <section className="relative bg-black">
+        <Trusted />
+      </section>
+
+      <section className="relative">
+        <UploadingPage/>
       </section>
     </main>
   );

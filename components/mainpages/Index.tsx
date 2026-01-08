@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Index() {
   return (
-    <section className="flex flex-col items-center px-4 sm:px-6 lg:px-8 text-center">
+    <section className="mb-10 flex flex-col items-center px-4 sm:px-6 lg:px-8 text-center">
       
       {/* AI Badge */}
       <div
