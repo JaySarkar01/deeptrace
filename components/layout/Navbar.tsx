@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X, LogIn } from "lucide-react";
 
 export default function Navbar() {
@@ -12,13 +13,18 @@ export default function Navbar() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
 
-          {/* Logo */}
           <Link href="/" className="flex items-center gap-2 text-white font-semibold">
-            <div className="h-8 w-8 rounded-full border border-white/30 flex items-center justify-center">
-              <span className="text-sm">⌁</span>
-            </div>
-            <span className="tracking-wide">DEEPTRACE</span>
-          </Link>
+  <div className="flex items-center justify-center">
+    <Image
+      src="/assets/logo/Group.png"
+      alt="DeepTrace Logo"
+      width={25}
+      height={25}
+      className="object-contain"
+    />
+  </div>
+  <span className="tracking-wide">DEEPTRACE</span>
+</Link>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8 text-sm text-gray-300">
@@ -60,9 +66,11 @@ export default function Navbar() {
             <Link href="#" onClick={() => setOpen(false)}>Plans</Link>
 
             <div className="mt-4 flex flex-col gap-3">
-              <button className="rounded-full border border-white/20 px-5 py-2 text-white">
-                Log In
-              </button>
+            <button className="rounded-full border border-white/20 bg-[#0F0E0F] px-5 py-2 text-white hover:bg-[#1a191a] transition">
+  Log In
+</button>
+
+
               <button className="rounded-full bg-white px-5 py-2 text-black font-medium">
                 Start Analysis
               </button>
