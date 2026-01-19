@@ -1,6 +1,8 @@
 import Index from "@/components/mainpages/Index"; 
 import Trusted from "@/components/mainpages/Trusted";
 import UploadingPage from "@/components/mainpages/Upload";
+import DeepfakeHero from "@/components/mainpages/Hero";
+import Architecture from "@/components/mainpages/Architecture";
 export default function Home() {
   return (
     <main>
@@ -21,6 +23,15 @@ export default function Home() {
 
       <section className="relative">
         <UploadingPage/>
+      </section>
+
+      <section>
+        <DeepfakeHero/>
+      </section>
+
+     <section className="p-0 m-0">
+
+        <Architecture/>
       </section>
     </main>
   );

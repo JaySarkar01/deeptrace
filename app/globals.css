@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+.glass {
+  background: rgba(20, 20, 20, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.glow {
+  box-shadow: 0 0 40px rgba(80,200,255,0.15);
+}
