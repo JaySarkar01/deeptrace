@@ -81,6 +81,35 @@ export default function Architecture() {
         </div>
 
       </div>
+
+      <div className="flex flex-col-2 w-5xl m-10 gap-10">
+        <div className="border border-zinc-700 rounded-xl p-5 items-start w-fit inline-flex flex-col gap-3">
+          <div>
+            <Image
+            src="/assets/Image/Vector.png"
+            width={30}
+            height={30}
+            alt="Vector"
+            />
+          </div>
+          <h1>For Enterprise Security</h1>
+          <p>Prevent CEO fraud and social engineering attacks. Verify identity in video calls and secure your internal communications against synthetic injection.</p>
+          <button>Secure Your Org.</button>
+        </div>
+        <div className="border border-zinc-700 rounded-xl p-5 w-fit inline-flex items-start flex-col gap-3">
+          <div>
+            <Image
+            src="/assets/Image/Group.png"
+            width={30}
+            height={30}
+            alt="Vector"
+            />
+          </div>
+          <h1>For Journalism & Media</h1>
+          <p>Verify user-generated content before broadcast. Protect your reputation by ensuring sources are authentic and unmodified.</p>
+          <button className="text-black bg-white rounded-2xl px-8 flex items-start justify-center">View Plans</button>
+        </div>
+      </div>
     </section>
   );
 }
