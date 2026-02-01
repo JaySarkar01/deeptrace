@@ -26,7 +26,7 @@ export default function Navbar() {
   <span className="tracking-wide">DEEPTRACE</span>
 </Link>
 
-          {/* Desktop Menu */}
+         
           <div className="hidden md:flex items-center gap-8 text-sm text-gray-300">
             <Link href="#" className="hover:text-white">Technology</Link>
             <Link href="#" className="hover:text-white">API</Link>

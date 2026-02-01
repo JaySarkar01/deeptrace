@@ -4,7 +4,7 @@ export default function Index() {
   return (
     <section className="mb-10 flex flex-col items-center px-4 sm:px-6 lg:px-8 text-center">
       
-      {/* AI Badge */}
+    
       <div
         className="relative mt-12 inline-flex items-center gap-3 rounded-full px-5 py-1.5
                    bg-[#071b1f] border border-cyan-400/30
@@ -20,7 +20,7 @@ export default function Index() {
         <span className="absolute inset-0 rounded-full ring-1 ring-cyan-400/20 blur-[2px]" />
       </div>
 
-      {/* Heading */}
+    
       <div className="mt-10 max-w-6xl">
         <h1 className="text-white text-3xl sm:text-4xl lg:text-7xl font-semibold leading-tight">
           Detect deepfakes
@@ -30,15 +30,15 @@ export default function Index() {
         </h2>
       </div>
 
-      {/* Description */}
+     
       <p className="mt-6 max-w-2xl text-sm sm:text-base text-zinc-400 leading-relaxed">
         Advanced multi-modal AI that identifies synthetic video, audio, and imagery.
         Built for trust, enterprise security, and scale.
       </p>
 
-      {/* CTA Buttons */}
+     
       <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
-        {/* Primary CTA */}
+        
         <button
           className="flex items-center gap-3 rounded-full bg-white px-6 py-3
                      text-sm font-semibold text-black
@@ -53,7 +53,7 @@ export default function Index() {
           Start Free Scan
         </button>
 
-        {/* Secondary CTA */}
+      
         <button
           className="flex items-center rounded-full border border-white/20
                      px-6 py-3 text-sm font-medium text-zinc-300
@@ -63,7 +63,7 @@ export default function Index() {
         </button>
       </div>
 
-      {/* Compliance */}
+
       <div className="mt-16 flex flex-col items-center gap-5">
         <span className="text-xs tracking-widest font-medium text-zinc-500">
           SECURITY COMPLIANCE
